@@ -43,6 +43,5 @@ Credit Card Fraud Detection (Kaggle, mlg-ulb): 285 тысяч транзакци
 - `sql/queries.sql` — все SQL-запросы с комментариями
 - `fraud_dashboard.pbix` — дашборд
 - `screenshots/fraud_dashboard_screenshot.png` — скриншот дашборда
-- `data/creditcard.csv` — исходные данные
 - `data/fraud_analysis_export.csv` — экспорт результата CTE-запроса 
   (топ-50 транзакций-аномалий по сумме)
